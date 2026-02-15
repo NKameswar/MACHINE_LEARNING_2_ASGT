@@ -112,10 +112,9 @@ The following 12 features were selected for model training:
 ---
 
 ## Author
+NEDUNURI SATYA SAI PRABHAKARA KAMESWAR
+Course: Machine Learning
 
-**[Your Name]**  
-Course: Machine Learning Classification Assignment  
-Institution: [Your Institution Name]  
 Date: February 2026
 
 ---
